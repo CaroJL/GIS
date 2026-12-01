@@ -7,6 +7,7 @@ Methode: Kartografische Darstellung der Sozialstruktur Berlins auf Ebene der Pla
 ## Einheit 2
 
 ![enter image description here](https://github.com/CaroJL/GIS/blob/main/Berlin_LOR_bev19.png?raw=true)
+Methode: Kartografische Darstellung der Bevölkerungsverteilung Berlins auf Ebene der 'Lebensweltlich orientierten Räume' (LOR) anhand von Bevölkerungsdaten aus dem Jahr 2019. In QGIS wurden absolute Bevölkerungszahlen und Bevölkerungsdichten dargestellt sowie unterschiedliche Klassifizierungsmethoden (natürliche Unterbrechungen nach Jenks, Quantile und gleiche Intervalle) angewendet. Ziel war es, den Einfluss der Datengrundlage und der gewählten Klassifizierungsmethode auf die kartografische Darstellung und deren Interpretation zu verdeutlichen.
 
 ## Einheit 4
 
